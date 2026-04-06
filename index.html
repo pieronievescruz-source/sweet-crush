@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sweet Crush</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #ffd6e0, #fff0f5);
+    }
+
+    /* HEADER */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        background: #ffb6c1;
+        position: sticky;
+        top: 0;
+    }
+
+    header h2 {
+        margin: 0;
+        font-size: 24px;
+    }
+
+    nav a {
+        margin-left: 25px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: white;
+    }
+
+    /* HERO + DESCRIPCIÓN */
+    .hero-descripcion {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 20px;
+        gap: 50px;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .hero-title {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    .hero-title h1 {
+        font-size: 70px;
+        margin: 0;
+        color: #ff69b4;
+    }
+
+    .hero-text {
+        flex: 1;
+        min-width: 250px;
+        font-size: 17px;
+        line-height: 1.7;
+        color: #333;
+    }
+
+    /* GALERÍA DE PRODUCTOS */
+    .productos {
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .productos h2 {
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+
+    .galeria {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .item {
+        width: 260px;
+        background: white;
+        border-radius: 15px;
+        padding: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .item:hover {
+        transform: translateY(-10px);
+    }
+
+    .item img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .item p {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    /* SECCIÓN FINAL */
+    .final-descripcion {
+        background: #ffb6c1;
+        color: #fff;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .final-descripcion h2 {
+        font-size: 40px;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+    }
+
+    .final-descripcion p {
+        font-size: 18px;
+        line-height: 1.7;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #333;
+        color: white;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .hero-title h1 {
+            font-size: 50px;
+            text-align: center;
+        }
+        .hero-text {
+            text-align: center;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>Sweet Crush</h2>
+    <nav>
+        <a href="#">Tienda</a>
+        <a href="#">Acerca de</a>
+        <a href="#">Contacto</a>
+        <a href="#">Carrito</a>
+    </nav>
+</header>
+
+<!-- HERO + DESCRIPCIÓN -->
+<section class="hero-descripcion">
+    <div class="hero-title">
+        <h1>Sweet Crush</h1>
+    </div>
+
+    <div class="hero-text">
+        <p>
+            Descubre el mundo de Sweet Crush, donde cada dulce es una obra de arte hecha a mano. 
+            Nuestros productos combinan ingredientes seleccionados con recetas tradicionales para ofrecer sabores que sorprenden y enamoran. 
+            Desde chocotejas con rellenos exquisitos hasta alfajores delicados que se deshacen en tu boca, cada creación refleja pasión y dedicación. 
+            Perfectos para regalar, celebrar o consentirte, nuestros dulces transforman cualquier momento en una experiencia memorable. 
+            Déjate llevar por la dulzura y encuentra tu favorito entre nuestra variedad artesanal.
+        </p>
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos">
+    <h2>Descubre tus gustos</h2>
+
+    <div class="galeria">
+
+        <div class="item">
+            <img src="c:\Users\PC\Pictures\Screenshots\choco.png" alt="chocotejas peruanas">
+            <p>Relleno a tu preferencia</p>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\PC\Downloads\eeee.webp" alt="alfajores">
+            <p>Relleno a tu preferencia</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SECCIÓN FINAL -->
+<section class="final-descripcion">
+    <h2>SOMOS SWEET CRUSH</h2>
+    <p>
+        Descubre el mundo de Sweet Crush, donde cada dulce es una obra de arte hecha a mano. 
+        Nuestros productos combinan ingredientes seleccionados con recetas tradicionales para ofrecer sabores que sorprenden y enamoran. 
+        Desde chocotejas con rellenos exquisitos hasta alfajores delicados que se deshacen en tu boca, cada creación refleja pasión y dedicación. 
+        Perfectos para regalar, celebrar o consentirte, nuestros dulces transforman cualquier momento en una experiencia memorable. 
+        Déjate llevar por la dulzura y encuentra tu favorito entre nuestra variedad artesanal.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Sweet Crush - 2026</p>
+</footer>
+
+</body>
+</html>
